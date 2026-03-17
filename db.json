@@ -1,0 +1,147 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "name": "Marc-André ter Stegen",
+      "number": 1,
+      "position": "GK",
+      "stats": {
+        "goles": 0,
+        "asistencias": 0,
+        "partidos": 22,
+        "tarjetasAmarillas": 1,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "2",
+      "name": "Dani Carvajal",
+      "number": 2,
+      "position": "DEF",
+      "stats": {
+        "goles": 1,
+        "asistencias": 3,
+        "partidos": 18,
+        "tarjetasAmarillas": 4,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "3",
+      "name": "Sergio Ramos",
+      "number": 4,
+      "position": "DEF",
+      "stats": {
+        "goles": 5,
+        "asistencias": 1,
+        "partidos": 25,
+        "tarjetasAmarillas": 6,
+        "tarjetasRojas": 1
+      }
+    },
+    {
+      "id": "4",
+      "name": "Jordi Alba",
+      "number": 18,
+      "position": "DEF",
+      "stats": {
+        "goles": 2,
+        "asistencias": 7,
+        "partidos": 20,
+        "tarjetasAmarillas": 3,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "5",
+      "name": "Luka Modric",
+      "number": 10,
+      "position": "MID",
+      "stats": {
+        "goles": 3,
+        "asistencias": 8,
+        "partidos": 24,
+        "tarjetasAmarillas": 2,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "6",
+      "name": "Pedri González",
+      "number": 8,
+      "position": "MID",
+      "stats": {
+        "goles": 4,
+        "asistencias": 6,
+        "partidos": 21,
+        "tarjetasAmarillas": 1,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "7",
+      "name": "Gavi",
+      "number": 6,
+      "position": "MID",
+      "stats": {
+        "goles": 2,
+        "asistencias": 5,
+        "partidos": 23,
+        "tarjetasAmarillas": 5,
+        "tarjetasRojas": 1
+      }
+    },
+    {
+      "id": "8",
+      "name": "Robert Lewandowski",
+      "number": 9,
+      "position": "FWD",
+      "stats": {
+        "goles": 22,
+        "asistencias": 4,
+        "partidos": 25,
+        "tarjetasAmarillas": 1,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "9",
+      "name": "Vinicius Jr.",
+      "number": 7,
+      "position": "FWD",
+      "stats": {
+        "goles": 15,
+        "asistencias": 9,
+        "partidos": 24,
+        "tarjetasAmarillas": 3,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "10",
+      "name": "Ansu Fati",
+      "number": 10,
+      "position": "FWD",
+      "stats": {
+        "goles": 6,
+        "asistencias": 2,
+        "partidos": 15,
+        "tarjetasAmarillas": 0,
+        "tarjetasRojas": 0
+      }
+    },
+    {
+      "id": "4e37",
+      "name": "Sergio Ramirez Moron",
+      "number": 69,
+      "position": "FWD",
+      "stats": {
+        "goles": 0,
+        "asistencias": 0,
+        "partidos": 0,
+        "tarjetasAmarillas": 0,
+        "tarjetasRojas": 7
+      }
+    }
+  ]
+}
